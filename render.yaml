@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: cpm2-licence-backend
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python3 server.py"
+    envVars:
+      - key: ADMIN_KEY
+        sync: false
